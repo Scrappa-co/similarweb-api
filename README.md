@@ -179,6 +179,7 @@ Similarweb publishes traffic once a month. `month` and `year` in the response sa
 
 - [Try the endpoints in the browser](https://scrappa.co/docs/playground?utm_source=github&utm_medium=repo&utm_campaign=similarweb-api)
 - [Use them in Claude, Cursor or ChatGPT with the MCP server](https://scrappa.co/docs/mcp-integration?utm_source=github&utm_medium=repo&utm_campaign=similarweb-api)
+- [Ready workflows for AI agents](https://github.com/Scrappa-co/market-research-skills): traffic, ads, reviews and local businesses as finished reports
 - Something is missing or broken? [Open an issue](https://github.com/Scrappa-co/similarweb-api/issues).
 
 ## License
